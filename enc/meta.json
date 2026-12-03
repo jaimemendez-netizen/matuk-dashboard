@@ -4,10 +4,10 @@
  "firmas": {
   "index.html": "366eacf8156edd95a76a4a5aa879a1fceabf6b63faacf2f506fff554ec8d13a4",
   "dashboard.html": "742b4b59c6ce88606275d2d3306bea7dbce8817f5a2744c521a4b99c053c596f",
-  "dashboard_pagos.html": "6ce3bd2ec6868d62c81fd4d604ca7e62d652f264ef19d3be521d5302ff167f56",
+  "dashboard_pagos.html": "36ad3d041a4e1f3baef4c4a2bcaf326a73ee9a6cae6283222cccd0d2cadf8717",
   "valores.html": "8be41d5c3f885145e67470d457d5a5ee84af7ca792ed3c8c7b2c60e57b2b0634",
   "cuentas_por_pagar.html": "efbe9f50fdf855a5cb24c1d34c9ff0f1199bab194884bd1e7d081d5314f620a2",
-  "data.json": "cca701381259f3021a0884e7c50236730e5f38a880adfbd65e539656454be817",
+  "data.json": "c796c86c570c183a35f7919c2dba0ec9d8a79095d32e4329179c04d9a8fec3cd",
   "dashboard_cobranza.html": "59973af898829aa65030aa1932c206a3589f82c3cca47f95bc4f68db38a439f3"
  }
 }
